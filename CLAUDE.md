@@ -186,7 +186,7 @@
 - Land Rover Range Rover Evoque L538 — хаб `land-rover-l538.html` (активна мультимедиа), `-multimedia.html`, системы `land-rover-l538-early.html` (2011–2015) и `-incontrol.html` (2016–2018): одна карточка CarPlay/AA. Ссылка из `land-rover-models.html` через словарь PAGE в генераторе.
 - BMW F70, G42, G20, Z4 E85, i3, i4, i5, i8, iX, X3 G45, 7 Series/i7 G70 (одна страница) — страницы модели без контента (`bmw-f70`, `-g42`, `-g20`, `-e85`, `-i01`, `-g26`, `-g60`, `-i12`, `-i20`, `-g45`, `-g70.html`; генератор `gen_bmw_soon.py`): все услуги «coming soon», Get a quote.
 - Volvo XC60 (I) 2008–2017 — хаб `volvo-xc60-i.html` (активна мультимедиа), `-multimedia.html`, `volvo-xc60-i-original.html` (одна карточка CarPlay/AA), как L538. Список моделей Volvo добавлен в `models.html` 2026-12-04; ссылка и фото в `volvo-models.html` — через PAGE/THUMB генератора.
-- Volvo V40 (P1) и S60 (II) — такие же наборы (`volvo-v40*.html`, `volvo-s60-ii*.html`), фото карточек общие с XC60 (I), в шапке «Photo coming soon».
+- Volvo V40 (P1) и S60 (II) — такие же наборы (`volvo-v40*.html`, `volvo-s60-ii*.html`), фото карточек общие с XC60 (I), фото машин свои.
 - Audi A4 B8 — перенесена: `audi-a4-b8.html` (мультимедиа, кодинг), `-multimedia.html`, `audi-a4-b8-oem1.html` (переписана по стандарту: 2 варианта экрана + камера), `-coding.html`; старые vehicle/solution/coding с параметрами A4 переадресуют.
 - Audi Q5 8R — перенесена так же, как A4 (`audi-q5-8r.html`, `-multimedia`, `-oem1`, `-coding.html`); фото в шапке на тёмном фоне с мягкими краями.
 - [ ] Lexus, Toyota, Suzuki
