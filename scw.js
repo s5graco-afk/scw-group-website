@@ -54,7 +54,7 @@
     el.innerHTML =
       logo +
       '<div><a href="mailto:' + SITE.email + '">' + SITE.email + '</a> · ' + SITE.location + '</div>' +
-      '<div><a href="' + waLink('Hi!') + '" target="_blank" rel="noopener">WhatsApp</a> · <a href="traffic-fines.html">Check traffic fines</a></div>' +
+      '<div><a href="' + waLink('Hi!') + '" target="_blank" rel="noopener">WhatsApp</a></div>' +
       '<div>© ' + SITE.year + ' SCW Group</div>';
   }
 
