@@ -72,6 +72,7 @@
 - `.vehicle-hero` — марка / модель `<h1>3 Series <span>(F30)</span></h1>` / годы / текст / фото
 - `.service-grid` + `.service-tile` (`.is-soon` — услуга пока недоступна). Порядок плиток: сначала доступные, потом «coming soon».
   У всех BMW есть кодинг (`{хаб}-coding.html`) и Software update (`{хаб}-software.html`, копия `bmw-f40-software.html`).
+  У всех хабов BMW есть плитка Activation (`assets/icon-service-activation.webp`) — пока «coming soon», первой среди недоступных.
   Заглушки из `gen_bmw_soon.py` после этого правились руками — не перегенерировать без переноса плиток.
 - `.card-grid` (+`.is-narrow`) + `.card` → `.card-media` (по умолчанию фото 16:9 на всю
   площадь без белых полей; `.is-padded` — предмет на белом фоне; `.is-natural` — квадратные/высокие фото целиком) (под фото тонкая белая линия — `--card-media-line`) + `.card-body` (`.card-label`, `h3`, `p`, `.card-cta`).
