@@ -252,6 +252,7 @@ main{
 .site-footer .footer-copy{
   white-space:nowrap;
 }
+.site-footer .footer-contact a{color:inherit;text-decoration:none}
 .site-footer .footer-status{
   white-space:nowrap;
 }
