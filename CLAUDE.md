@@ -74,7 +74,7 @@
   У всех BMW есть кодинг (`{хаб}-coding.html`) и Software update (`{хаб}-software.html`, копия `bmw-f40-software.html`).
   У всех хабов BMW есть плитка Activation (`assets/icon-service-activation.webp`). Активна у моделей, выпускавшихся с 2019 и новее, кроме электрических
   (F20, F22, F30, F32, F39, F40, F44, F45/F46, F70, G01, G02, G07, G20, G42, G45, G70, U06) → `{хаб}-activation.html`
-  (генератор `_tools/gen_activation.py`, список функций пока «is being prepared» + Get a quote); у остальных — «coming soon».
+  (генератор `_tools/gen_activation.py`; иконка Remote Start; на странице одна опция — Remote Engine Start для бензиновых примерно с 2019, «требует проверки на авто» + Get a quote); у остальных — «coming soon».
   Заглушки из `gen_bmw_soon.py` после этого правились руками — не перегенерировать без переноса плиток.
 - `.card-grid` (+`.is-narrow`) + `.card` → `.card-media` (по умолчанию фото 16:9 на всю
   площадь без белых полей; `.is-padded` — предмет на белом фоне; `.is-natural` — квадратные/высокие фото целиком) (под фото тонкая белая линия — `--card-media-line`) + `.card-body` (`.card-label`, `h3`, `p`, `.card-cta`).
