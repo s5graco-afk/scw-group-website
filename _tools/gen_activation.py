@@ -46,8 +46,8 @@ for hub in HUBS:
     h = open(f'{hub}.html').read()
     if f'href="{hub}-activation.html"' in h:  # tile already active
         continue
-    old = '<div class="service-tile is-soon"><img src="assets/icon-service-activation.webp" alt="Activation (remote engine start) — coming soon" loading="lazy"></div>'
+    old = '<div class="service-tile is-soon"><img src="assets/icon-service-remote-start.webp" alt="Activation (remote engine start) — coming soon" loading="lazy"></div>'
     assert h.count(old)==1, hub
-    h = h.replace(old, f'<a class="service-tile" href="{hub}-activation.html"><img src="assets/icon-service-activation.webp" alt="Activation — remote engine start" loading="lazy"></a>')
+    h = h.replace(old, f'<a class="service-tile" href="{hub}-activation.html"><img src="assets/icon-service-remote-start.webp" alt="Activation — remote engine start" loading="lazy"></a>')
     open(f'{hub}.html','w').write(h)
     print(hub, model)

@@ -72,7 +72,7 @@
 - `.vehicle-hero` — марка / модель `<h1>3 Series <span>(F30)</span></h1>` / годы / текст / фото
 - `.service-grid` + `.service-tile` (`.is-soon` — услуга пока недоступна). Порядок плиток: сначала доступные, потом «coming soon».
   У всех BMW есть кодинг (`{хаб}-coding.html`) и Software update (`{хаб}-software.html`, копия `bmw-f40-software.html`).
-  У всех хабов BMW есть плитка Activation (`assets/icon-service-activation.webp`). Активна у моделей, выпускавшихся с 2019 и новее, кроме электрических
+  У всех хабов BMW есть плитка Activation (`assets/icon-service-remote-start.webp`). Активна у моделей, выпускавшихся с 2019 и новее, кроме электрических
   (F20, F22, F30, F32, F39, F40, F44, F45/F46, F70, G01, G02, G07, G20, G42, G45, G70, U06) → `{хаб}-activation.html`
   (генератор `_tools/gen_activation.py`; иконка Remote Start; на странице одна опция — Remote Engine Start для бензиновых примерно с 2019, «требует проверки на авто» + Get a quote); у остальных — «coming soon».
   Заглушки из `gen_bmw_soon.py` после этого правились руками — не перегенерировать без переноса плиток.
