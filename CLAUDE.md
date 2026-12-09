@@ -189,7 +189,7 @@
 - Volvo V40 (P1) и S60 (II) — такие же наборы (`volvo-v40*.html`, `volvo-s60-ii*.html`), фото карточек общие с XC60 (I), фото машин свои.
 - Audi A4 B8 — перенесена: `audi-a4-b8.html` (мультимедиа, кодинг), `-multimedia.html`, `audi-a4-b8-oem1.html` (переписана по стандарту: 2 варианта экрана + камера), `-coding.html`; старые vehicle/solution/coding с параметрами A4 переадресуют.
 - Audi Q5 8R — перенесена так же, как A4 (`audi-q5-8r.html`, `-multimedia`, `-oem1`, `-coding.html`); фото в шапке на тёмном фоне с мягкими краями.
-- Страница `traffic-fines.html` (проверка/оплата штрафов Кипра — только ссылки на CyCameraSystem и JCCsmart, данные не собираем); ссылка «Check traffic fines» в футере (`scw.js` и `index.html`) и 6-й пункт «TRAFFIC FINES» в блоке услуг на главной (`.service-link`, стили в конце `styles.css`).
+- Страница `traffic-fines.html` (проверка/оплата штрафов Кипра — только ссылки на CyCameraSystem и JCCsmart, данные не собираем); ссылка «Check traffic fines» в футере (`scw.js` и `index.html`) и 1-й (первый, по просьбе владельца) пункт «TRAFFIC FINES» в блоке услуг на главной (`.service-link`, стили в конце `styles.css`).
 - [ ] Lexus, Toyota, Suzuki
 - Главная: плитки марок с хромированными логотипами `assets/logo-{марка}.webp` (прозрачный фон, ~400 px),
   стиль — в конце `styles.css` (главная ещё на старых стилях). Есть у всех марок (Honda — чёрная эмблема, осветлена до серебра).
